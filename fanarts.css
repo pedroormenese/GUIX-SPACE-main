@@ -1,0 +1,431 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Vina+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rethink+Sans:ital,wght@0,400..800;1,400..800&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Vina+Sans&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body, html{
+    height: 100%;
+    background: linear-gradient(to right, #6B00FF, #380086, #0F0024);
+    scroll-behavior: smooth;
+}
+p {
+    font-family: Rethink Sans;
+    color: white;
+}
+/* ======================================Background*/
+.background {
+    display: flex;
+    position: absolute;
+    z-index: 0;
+    background-image: url("assets/Fundo.png");
+    opacity: 30%;
+    width: 100%;
+    height: 237%;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-size: 110%;
+    top: 271px;
+    overflow: visible;
+}
+
+
+/* ======================================Superior*/
+header {
+    display: flex;
+    position:sticky;
+    justify-content: space-around;
+    align-items: center;
+    width: 1861px;
+    height: 158px;
+    background: linear-gradient(to right, #6B00FF, #380086);
+    border-radius: 174px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 14px;
+    margin-bottom: 35px;
+}
+
+header a {
+    display: flex;
+    align-items: center;
+    font-family: Rethink Sans;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+    color: white;
+}
+
+.title {
+    font-family: Rethink Sans;
+    text-align: center;
+    color: white;
+    font-size: 90px;
+    font-weight: 800;
+    z-index: 1;
+}
+
+header > a img {
+    width: 20px;
+    height: 20px;
+    margin-right: 4px;
+}
+
+.logo {
+    width: 140px;
+    height: 140px;
+}
+
+button {
+    z-index: 2;
+    width: 276px;
+    height: 70px;
+    background: linear-gradient(to right, #5B00A6, #6308C3);
+    border-radius: 179px;
+    border: 2px transparent;
+    color: white;
+    font-family: Rethink Sans;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+/*========================================Meio*/
+.general {
+    display: flex;
+    flex-direction:column;
+    gap: 30px;
+    align-items: center;
+    width: 100%;
+}
+
+
+.icon-container img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.caixa {
+    display: flex;
+    width: 1348px;
+    height: 766px;
+    background: linear-gradient(
+    to right,
+    rgba(107, 0, 255, 0.8),
+    rgba(56, 0, 134, 0.8)
+);
+    z-index: 1;
+    border-radius: 179px;
+
+}
+
+.internalbox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 492px;
+    height: 766px;
+    background: linear-gradient(to right, rgba(57, 0, 136, 0.8),
+    rgba(56, 0, 134, 0.8));
+    border-radius: 179px;
+}
+
+.internalbox > h2 {
+    font-family: Rethink Sans;
+    align-items: center;
+    font-size: 32px;
+    font-weight: 500;
+    color: white;
+    margin-top: 52px;
+}
+
+.fotos{
+    display: flex;
+    justify-content: center;
+    width: 856px;
+    height: 766px;
+    flex-direction: column;
+    align-items: center;
+    overflow:visible;
+}
+
+.foto{
+    display: block;
+    width: auto;
+    height: auto;
+    object-fit: cover;
+}
+
+.texto{
+    display: flex;
+    text-align: left;
+
+    flex-direction: column;
+    width: 597px;
+    height: 663px;
+    font-size: 30px;
+    line-height: 120%;
+}
+
+.bottombox {
+    display: flex;
+    align-items: center;
+    width: 1348px;
+    height: 67px;
+    margin-bottom: 83px;
+    background: linear-gradient(to right, rgba(107, 0, 255, 0.8), rgba(56, 0, 134, 0.8));
+    border-radius: 179px;
+    z-index: 2;
+}
+
+.bottombox > .perfil {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100%;
+    width: 856px;
+    gap: 15px;
+    margin-left: 34px;
+}
+.perfil img {
+    width: 40px;
+    height: 40px;
+}
+.perfil p {
+    font-family: Rethink Sans;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.rightside {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 492px;
+    height: 67px;
+    background: linear-gradient(to right, rgba(57, 0, 136, 0.8), rgba(56, 0, 134, 0.8));
+    border-radius: 179px;
+}
+
+.rightside img {
+    width: 40px;
+    height: 40px;
+}
+.vr {
+    width: 1px;
+    height: 100%;
+    background-color: #ffffff;
+}
+
+.caixa2 {
+    display: flex;
+    flex-direction: column;
+    width: 1348px;
+    height: 766px;
+    background: linear-gradient(
+    to right,
+    rgba(107, 0, 255, 0.8),
+    rgba(56, 0, 134, 0.8)
+);
+    z-index: 1;
+    border-radius: 179px;
+}
+
+.caixa2 > h2 {
+    gap: 78px;
+    font-family: Rethink Sans;
+    font-size: 48px;
+    font-weight: 800;
+    margin-top: 55px;
+    margin-bottom: 78px;
+    margin-left: 127px;
+    color:white
+}
+
+.geral {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    height: 100%;
+}
+.caixa2 .dados {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    font-size: 37px;
+    color: white;
+    width: 100%;
+    margin-left: 120px;
+}
+
+.input1 {
+    width: 489px;
+    height: 54px;
+    border-radius: 179px;
+    background: linear-gradient(to right, rgba(91, 0, 166, 0.7), rgba(99, 8, 195, 0.7));
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 24px;
+}
+
+.input1::placeholder {
+    font-family: Rethink Sans;
+    font-size: 24px;
+    font-weight: auto;
+    padding-left: 50px;
+    color:white;
+}
+
+.dados p {
+    font-family: Rethink Sans;
+    font-size: 37px;
+    color: white;
+    font-weight: 600;
+}
+
+.coluna {
+    display: flex;
+    flex-direction: column;
+}
+.aneximages {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 120px;
+}
+
+.aneximages img {
+    display: flex;
+    width: 188px;
+    height: 188px;
+}
+.input2 {
+    display: flex;
+
+    gap: 20px;
+    font-family: Rethink Sans;
+    color: white;
+    font-weight: 300;
+    background: linear-gradient(to right, rgba(91, 0, 166, 0.7), rgba(99, 8, 195, 0.7));
+    width: 489px;
+    height: 54px;
+}
+
+.upload-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: 420px;
+    height: 300px;
+
+    border-radius: 70px;
+    cursor: pointer;
+
+    background: linear-gradient(to right, rgba(91, 0, 166, 0.7), rgba(99, 8, 195, 0.7));
+
+    transition: 0.2s;
+}
+
+.upload-box img {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+span {
+    font-family: Rethink Sans;
+    font-size: 24px;
+    color: white;
+}
+/*========================================Fim*/
+footer {
+    background: linear-gradient(to right, #5D00DE, #310076);
+    z-index: 0;
+    width: 100%;
+    height: 409px;
+    margin-top: 171px;
+}
+
+footer > .informacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-left: 652px;
+}
+
+
+.informacoes > .guixlogo {
+    width: 91px;
+    height: 91px;
+    overflow: visible;
+}
+.guixlogo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.informacoes > a {
+    font-family: Rethink Sans;
+    font-size: 32px;
+    color: white;
+    text-decoration: none;
+}
+
+.informacoes > .iconsarea {
+    display: flex;
+    height: 36px;
+    gap: 15px;
+    overflow: visible;
+}
+
+.iconsarea > .icons img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+footer > .direitos {
+    font-family: Rethink Sans;
+    font-size: 24px;
+    text-align: center;
+    color: white;
+    margin-top: 52px;
+    font-weight: 400;
+}
+
+.direitos > img {
+    width: 17px;
+    height: 17px;
+}
+
+footer > .anchor {
+    display: flex;
+    position: absolute;
+    width: 96px;
+    height: 96px;
+    background-color: rgba(94, 0, 226, 0.36);
+    border-radius: 100px;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    left: 2000px;
+    top: 1450px;
+}
+.anchor img {
+    display: block;
+    width: 36.5px;
+    height: 52px;
+    object-fit: cover;
+}
+
